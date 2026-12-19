@@ -2,13 +2,13 @@
 
 **Would you assign a point to the same cluster by eye?** In a rerun of my seven-feature K-means example, **41 of 200 records** are closer to a different centre after projection onto two dimensions.
 
-[Explore the charts](#explore-the-charts) · [Check the projection](#check-the-projection) · [Rebuild the viewer](#rebuild-the-viewer)
+[Open the live demo](https://yirenyinjiuzui.github.io/visualisation-lab/) · [Explore the charts](#explore-the-charts) · [Check the projection](#check-the-projection) · [Rebuild the viewer](#rebuild-the-viewer)
 
 ![Plot Atlas showing four projected clusters with a seven-indicator profile for group D](preview.png)
 
 ## Explore the charts
 
-Download the repository as a ZIP, extract it and open [explore.html](explore.html) in a browser. The four views work offline in English and Chinese.
+The four interactive views are available in English and Chinese. For offline use, [download the ZIP](https://codeload.github.com/yirenyinjiuzui/visualisation-lab/zip/refs/heads/main), extract it and open `explore.html` in a browser.
 
 | View | Try this | What to look for |
 | --- | --- | --- |
